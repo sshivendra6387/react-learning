@@ -1,0 +1,21 @@
+// ==========================================
+// SCSS Variables
+// ==========================================
+$primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+$decrement-gradient: linear-gradient(135deg, #ff6b6b 0%, #ee5a5a 100%);
+$background-gradient: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+
+$white: #ffffff;
+$white-05: rgba(255, 255, 255, 0.05);
+$white-10: rgba(255, 255, 255, 0.1);
+$white-50: rgba(255, 255, 255, 0.5);
+
+$border-radius-lg: 24px;
+$border-radius-md: 16px;
+$border-radius-sm: 12px;
+
+$shadow-card: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+$shadow-increment: 0 4px 15px rgba(102, 126, 234, 0.3);
+$shadow-decrement: 0 4px 15px rgba(238, 90, 90, 0.3);
+
+$transition-fast: all 0.2s ease;

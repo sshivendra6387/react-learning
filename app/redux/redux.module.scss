@@ -1,0 +1,103 @@
+@use './variable.module.scss' as *;
+
+// ==========================================
+// Container Styles
+// ==========================================
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: $background-gradient;
+    padding: 20px;
+}
+
+// ==========================================
+// Card Styles
+// ==========================================
+.card {
+    background: $white-05;
+    backdrop-filter: blur(10px);
+    border-radius: $border-radius-lg;
+    padding: 48px;
+    text-align: center;
+    border: 1px solid $white-10;
+    box-shadow: $shadow-card;
+    min-width: 320px;
+}
+
+// ==========================================
+// Typography
+// ==========================================
+.title {
+    font-size: 28px;
+    font-weight: 700;
+    color: $white;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.5px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: $white-50;
+    margin: 0 0 32px 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+// ==========================================
+// Counter Display
+// ==========================================
+.counterDisplay {
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+    border-radius: $border-radius-md;
+    padding: 32px 48px;
+    margin-bottom: 32px;
+    border: 1px solid $white-10;
+}
+
+.counterValue {
+    font-size: 72px;
+    font-weight: 800;
+    background: $primary-gradient;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: block;
+}
+
+// ==========================================
+// Button Styles
+// ==========================================
+.buttonGroup {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+%button-base {
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: $border-radius-sm;
+    cursor: pointer;
+    transition: $transition-fast;
+    color: $white;
+
+    &:hover {
+        transform: scale(1.05);
+    }
+}
+
+.decrementButton {
+    @extend %button-base;
+    background: $decrement-gradient;
+    box-shadow: $shadow-decrement;
+}
+
+.incrementButton {
+    @extend %button-base;
+    background: $primary-gradient;
+    box-shadow: $shadow-increment;
+}
